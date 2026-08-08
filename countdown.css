@@ -1,0 +1,134 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #081c15;
+    background-image: radial-gradient(circle at top, #1b4332 0%, #081c15 70%);
+    margin: 2em auto;
+    width: 450px;
+    padding: 1.5em 1.5em 1.5em 2em;
+    border: 1px solid #40916c;
+    border-radius: 1em;
+    box-shadow: 0 0 25px rgba(116, 198, 157, 0.25);
+    color: #d8f3dc;
+    position: relative;
+}
+h1 {
+    color: #95d5b2;
+    text-align: center;
+    letter-spacing: 1px;
+}
+div {
+    margin-bottom: 1em;
+}
+label {
+    display: inline-block;
+    width: 6em;
+    color: #b7e4c7;
+}
+input {
+    height: 1.5em;
+    width: 20em;
+    border: 1px solid #52b788;
+    border-radius: 0.25em;
+    background-color: #0b2818;
+    color: #d8f3dc;
+    padding: 0 0.25em;
+}
+input::placeholder {
+    color: #74c69d;
+    opacity: 0.6;
+}
+button {
+    height: 2.2em;
+    width: 10em;
+    border: none;
+    border-radius: 0.25em;
+    background-color: #40916c;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+button:hover {
+    background-color: #52b788;
+    transform: translateY(-1px);
+}
+#message {
+    color: #b7e4c7;
+    font-weight: bold;
+    width: auto;
+}
+
+#confetti-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 999;
+}
+
+.calendar {
+    background-color: #0b2818;
+    border: 1px solid #40916c;
+    border-radius: 0.5em;
+    padding: 0.75em;
+    width: 20.5em;
+    box-sizing: border-box;
+}
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.5em;
+    color: #b7e4c7;
+    font-weight: bold;
+}
+.calendar-header button {
+    height: auto;
+    width: auto;
+    padding: 0.1em 0.6em;
+    font-size: 1.1em;
+    background-color: #2d6a4f;
+}
+.calendar-header button:hover {
+    background-color: #40916c;
+}
+.calendar-daynames {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    font-size: 0.75em;
+    color: #74c69d;
+    margin-bottom: 0.25em;
+}
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 2px;
+}
+.calendar-grid button {
+    height: 2em;
+    width: 100%;
+    padding: 0;
+    font-size: 0.85em;
+    background-color: #10331f;
+    color: #d8f3dc;
+    border: 1px solid transparent;
+    border-radius: 0.25em;
+}
+.calendar-grid button:hover {
+    background-color: #40916c;
+}
+.calendar-grid button.empty {
+    background-color: transparent;
+    cursor: default;
+}
+.calendar-grid button.today {
+    border-color: #74c69d;
+}
+.calendar-grid button.selected {
+    background-color: #52b788;
+    color: #08120d;
+    font-weight: bold;
+}

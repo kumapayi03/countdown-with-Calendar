@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Countdown</title>
+    <link rel="stylesheet" href="countdown.css">
+</head>
+<body>
+    <h1>Countdown To...</h1>
+    <div>
+        <label for="event">Event Name:</label>
+        <input type="text" id="event">
+    </div>
+    <div>
+        <label for="date">Event Date:</label>
+        <input type="text" id="date" placeholder="MM/DD/YYYY" autocomplete="off">
+    </div>
+
+    <div id="calendar" class="calendar">
+        <div class="calendar-header">
+            <button type="button" id="calPrev" aria-label="Previous month">&#8249;</button>
+            <span id="calMonthYear"></span>
+            <button type="button" id="calNext" aria-label="Next month">&#8250;</button>
+        </div>
+        <div class="calendar-daynames">
+            <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+        </div>
+        <div class="calendar-grid" id="calGrid"></div>
+    </div>
+
+    <div>
+        <label>&nbsp;</label>
+        <button id="countdown">Countdown!</button>
+    </div>
+    <div>
+        <label id="message"></label>
+    </div>
+    <canvas id="confetti-canvas"></canvas>
+	<script src="confetti.js"></script>
+	<script src="calendar.js"></script>
+	<script src="countdown.js"></script>
+</body>
+</html>
